@@ -1,4 +1,4 @@
-# Santa's Secret
+# Santa's Secret App
 
 A single-purpose Secret Santa app. There are no events, event dates, invitations, player dashboards, public registration, wishlists, notifications, or email delivery.
 
